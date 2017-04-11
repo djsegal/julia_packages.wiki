@@ -1,3 +1,3 @@
-+ `service unicorn restart;  RAILS_ENV=production bin/delayed_job restart; whenever . --update-crontab
++ `bundle install; RAILS_ENV=production bin/delayed_job restart; whenever . --update-crontab; service unicorn restart;
 `
 + `git fetch --all; git reset origin/master --hard`
