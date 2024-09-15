@@ -40,3 +40,5 @@ heroku run rake db:seed
 
 heroku run bash -c "SEED_TARGET=readmes rake db:seed"
 ```
+
+// this is done in two steps now that there are so many packages and large readmes
