@@ -36,5 +36,6 @@ If everything went ok, you can now visit [localhost:3000](http://localhost:3000/
 Seeding:
 
 heroku run rake db:seed
+
 heroku run bash -c "SEED_TARGET=readmes rake db:seed"
 
