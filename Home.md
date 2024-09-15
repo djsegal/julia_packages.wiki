@@ -37,8 +37,9 @@ If everything went ok, you can now visit [localhost:3000](http://localhost:3000/
 
 ```bash
 heroku run rake db:seed
-
-heroku run bash -c "SEED_TARGET=readmes rake db:seed"
+heroku run rake custom_seed:readmes
 ```
 
 // this is done in two steps now that there are so many packages and large readmes
+
+(in future maybe just want to eat logs from sql)
